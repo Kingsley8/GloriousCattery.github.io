@@ -259,7 +259,7 @@
         </div>
 
 <div class="credit">
-    <span>Copyright @2023 Glorious Cattery</span>
+    <span>Copyright &copy; <span id="year"></span> Glorious Cattery</span>
 
     </div>
 </section>
@@ -269,6 +269,9 @@
 
 <!-- custom js file link  -->
 <script src="js/script.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>    
 
 </body>
 </html>
